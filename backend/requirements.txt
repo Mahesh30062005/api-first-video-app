@@ -1,0 +1,9 @@
+flask
+flask-pymongo
+flask-jwt-extended
+flask-bcrypt
+flask-cors
+flask-limiter
+yt-dlp
+python-dotenv
+gunicorn
